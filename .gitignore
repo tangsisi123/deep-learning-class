@@ -1,0 +1,17 @@
+# dataset
+codes/dataset/MNIST/
+
+# model weights / checkpoints
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+codes/saved_models/
+best_models/
+codes/best_models/
+
+mynn/test.py
+
